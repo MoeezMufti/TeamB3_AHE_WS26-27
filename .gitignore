@@ -1,21 +1,23 @@
-# Ignore build output directory
-/build
-/export
+# Vivado project of the Retro Maze game
+# (generated; rebuilt from the Tcl script in Project/hw/)
+Project/hw/build/
 
-# Ignore object files and dependent files
-.o
-.d
+# Vivado temporary files, journals and logs (in any folder)
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.*
 
-#Ignore logs folder and log files
-/logs
-.log
+# Vivado generated folders (in any folder, e.g. inside ip_repo/)
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
 
-#Ignore lock files
-.lock
-
-.bin
-.pdi
-.vitisWorkspace.json
-
-_ide/logs
-_ide/.wsdata
+# Vitis workspace (generated; our own C code lives in Project/sw/)
+vitis_ws/
+_ide/
+.metadata/
